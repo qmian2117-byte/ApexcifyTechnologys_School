@@ -189,3 +189,4 @@ The frontend includes a **full demo mode** with mock data. Click any Quick Login
 
 *Built with ❤️ by EduManage — 2026*
 # ApexcifyTechnologys_School
+# ApexcifyTechnologys_School
